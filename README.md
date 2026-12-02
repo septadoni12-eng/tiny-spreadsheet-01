@@ -1,2 +1,2 @@
 # tiny-spreadsheet-01
-SPEC-exact spreadsheet evaluator
+SPEC-exact evaluator
